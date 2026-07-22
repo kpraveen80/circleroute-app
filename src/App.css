@@ -560,6 +560,12 @@
   text-align: center;
   margin: 0;
 }
+.login-helper {
+  font: 400 12px/1.4 "Inter", sans-serif;
+  color: var(--text-faint);
+  text-align: center;
+  margin: -2px 0 0;
+}
 .login-form {
   width: 100%;
   display: flex;

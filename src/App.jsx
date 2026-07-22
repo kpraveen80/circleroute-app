@@ -91,7 +91,8 @@ export default function App() {
   const handleLogin = useCallback((name) => {
     setUserName(name);
     setIsLoggedIn(true);
-  }, []);
+    showToast(`Welcome, ${name}!`);
+  }, [showToast]);
 
   const playDemo = useCallback(() => {
     stopDemo();

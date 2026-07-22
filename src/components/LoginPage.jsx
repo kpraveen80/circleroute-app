@@ -5,8 +5,9 @@ export default function LoginPage({ onLogin }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (name.trim()) {
-      onLogin(name.trim());
+    const trimmedName = name.trim();
+    if (trimmedName) {
+      onLogin(trimmedName);
     }
   };
 
@@ -26,9 +27,12 @@ export default function LoginPage({ onLogin }) {
             onChange={(e) => setName(e.target.value)}
             className="login-input"
             autoFocus
+            required
+            maxLength={24}
           />
+          <p className="login-helper">Enter your name and we’ll start the guided demo automatically.</p>
           <button type="submit" className="login-btn">
-            Explore Demo
+            Continue to Demo
           </button>
         </form>
         <p className="login-footer">
