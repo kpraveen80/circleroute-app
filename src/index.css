@@ -1,0 +1,81 @@
+:root {
+  --navy: #12304a;
+  --blue: #4f8ef7;
+  --blue-tint: #eaf2ff;
+  --green: #7ed957;
+  --success: #12a150;
+  --success-tint: #e8f9ee;
+  --bg: #eef1f5;
+  --surface: #ffffff;
+  --surface-alt: #f5f7fa;
+  --border: #e6eaef;
+  --text: var(--navy);
+  --text-muted: #8894a0;
+  --text-faint: #9aa7b2;
+  --text-secondary: #5b6b78;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--text);
+  overscroll-behavior-y: none;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--navy);
+}
+
+input {
+  font-family: inherit;
+}
+input::placeholder {
+  color: var(--text-faint);
+}
+
+button {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.tap {
+  transition: transform 0.1s;
+}
+.tap:active {
+  transform: scale(0.94);
+}
+.tap-sm:active {
+  transform: scale(0.96);
+}
